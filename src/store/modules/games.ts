@@ -27,12 +27,11 @@ const products: Product[] = [
     'https://apps.apple.com/us/app/bee-sweeper/id6792990533',
     'https://play.google.com/store/apps/details?id=com.yellowduckgames.beesweeper',
     4),
-  // Store links stay empty (page shows "Coming soon") until the listings are live.
   generateProduct('profitable',
     'Profitable: Venture Tycoon',
     `${BasePath}/profitable`,
-    '',
-    '',
+    'https://apps.apple.com/us/app/profitable-venture-tycoon/id6831397868',
+    'https://play.google.com/store/apps/details?id=com.yellowduckgames.profitable',
     4),
   // Browser game hosted on this site at /fix-the-invader/ (build of the fix-invader-web repo).
   generateProduct('fix-the-invader',
